@@ -1,4 +1,7 @@
 import type { AlbumPageItem } from '../types/album';
+import sampleAlleyUrl from '../assets/images/sample_alley_morning_1795738785955.jpg';
+import sampleCoastalUrl from '../assets/images/sample_coastal_horizon_1795738785996.jpg';
+import sampleTableUrl from '../assets/images/sample_sunlit_table_1795738786409.jpg';
 
 interface SampleDefinition {
   url: string;
@@ -11,7 +14,7 @@ interface SampleDefinition {
 
 const SAMPLES: SampleDefinition[] = [
   {
-    url: '/src/assets/images/sample_alley_morning_1795738785955.jpg',
+    url: sampleAlleyUrl,
     fileName: 'morning_alley.jpg',
     title: '오래된 돌담길의 아침',
     description:
@@ -20,7 +23,7 @@ const SAMPLES: SampleDefinition[] = [
     height: 1056,
   },
   {
-    url: '/src/assets/images/sample_coastal_horizon_1795738785996.jpg',
+    url: sampleCoastalUrl,
     fileName: 'coastal_horizon.jpg',
     title: '해질녘 검은 바위 해안',
     description:
@@ -29,7 +32,7 @@ const SAMPLES: SampleDefinition[] = [
     height: 1056,
   },
   {
-    url: '/src/assets/images/sample_sunlit_table_1795738786409.jpg',
+    url: sampleTableUrl,
     fileName: 'sunlit_table.jpg',
     title: '창가의 오후와 작은 기록',
     description:

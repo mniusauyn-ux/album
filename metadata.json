@@ -1,0 +1,8 @@
+{
+  "name": "사진 넣은 pdf 파일 만드는 앱",
+  "description": "사진 여러 장을 올려 한 쪽에 한 장씩 제목과 설명을 기록하고 PDF로 저장할 수 있는 포토 앨범 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
